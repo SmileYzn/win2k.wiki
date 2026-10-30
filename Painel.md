@@ -9,7 +9,7 @@ Da esquerda para a direita, numa barra de 28 px na parte de baixo da tela:
 
 | Item | Plugin |
 |---|---|
-| Botão **Iniciar** | Menu de aplicativos, com o [[Menu Iniciar|Menu-Iniciar]] do tema |
+| Botão **Iniciar** | Menu de aplicativos, com o [Menu Iniciar](Menu-Iniciar) do tema |
 | Separador gravado e alça | Desenhados pelo tema no botão seguinte |
 | Inicialização rápida | Mostrar área de trabalho, Gerenciador de arquivos, Navegador web, Mousepad, Galculator, Emulador de terminal |
 | Separador gravado e alça | Desenhados pelo tema na lista de janelas |

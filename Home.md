@@ -17,15 +17,15 @@ Detalhes em [[Instalação]].
 | Página | Conteúdo |
 |---|---|
 | [[Instalação]] | Requisitos, assistente, linha de comando, desinstalação |
-| [[Tema de janelas|Tema-de-janelas]] | GTK 2/3/4, libadwaita, xfwm4, outros gerenciadores |
+| [Tema de janelas](Tema-de-janelas) | GTK 2/3/4, libadwaita, xfwm4, outros gerenciadores |
 | [[Ícones]] | Pacote de ícones e galeria |
 | [[Cursores]] | Ponteiros do mouse |
 | [[Sons]] | Esquema de sons e como ativar |
-| [[Menu Iniciar|Menu-Iniciar]] | Estrutura do menu e como funciona |
+| [Menu Iniciar](Menu-Iniciar) | Estrutura do menu e como funciona |
 | [[Painel]] | Barra de tarefas Windows 2000 |
-| [[Papel de parede|Papel-de-parede]] | Papéis de parede |
-| [[Tela de login|Tela-de-login]] | Tema do LightDM GTK Greeter |
-| [[Problemas conhecidos|Problemas-conhecidos]] | O que pode dar errado e como resolver |
+| [Papel de parede](Papel-de-parede) | Papéis de parede |
+| [Tela de login](Tela-de-login) | Tema do LightDM GTK Greeter |
+| [Problemas conhecidos](Problemas-conhecidos) | O que pode dar errado e como resolver |
 | [[Desenvolvimento]] | Estrutura do projeto, detalhes técnicos e testes |
 | [[Créditos]] | Origem do tema e direitos |
 
