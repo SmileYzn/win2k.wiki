@@ -12,6 +12,21 @@ cp -r Theme/Win2k/gtk-4.0/. ~/.config/gtk-4.0/
 
 Reabra o aplicativo. Repita a cópia sempre que atualizar o tema.
 
+## Animações e barras de rolagem finas no GNOME
+
+**Causa:** o tema pede menus sem animação e barras de rolagem sempre visíveis
+(`gtk-4.0/settings.ini`). No XFCE isso funciona, mas no GNOME as configurações do próprio
+GNOME têm prioridade sobre o tema, e os apps GTK 4 continuam animando e usando a barra fina.
+
+**Solução:** no GNOME, desligue as duas opções:
+
+```sh
+gsettings set org.gnome.desktop.interface enable-animations false
+gsettings set org.gnome.desktop.interface overlay-scrolling false
+```
+
+O instalador não faz isso, porque as opções valem para todo o GNOME, inclusive o GNOME Shell.
+
 ## Cursor antigo em apps Java, Qt e outros
 
 **Causa:** a variável `XCURSOR_THEME` tem prioridade sobre o tema de cursor do XFCE.
