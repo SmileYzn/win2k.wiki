@@ -46,6 +46,3 @@ sudo gtk-update-icon-cache -f -t /usr/share/icons/Win2k
    ```
 
 3. Reinstale o componente *Ícones*.
-
-Cerca de 100 links do pacote estão quebrados, herdados do SE98. O GTK ignora esses nomes,
-e o tema funciona normalmente.
